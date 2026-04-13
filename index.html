@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Opportunities</title>
+
+<style>
+body{
+  margin:0;
+  font-family:-apple-system;
+  background:#f5f5f5;
+}
+
+/* HEADER */
+.header{
+  text-align:center;
+  font-size:24px;
+  font-weight:600;
+  padding:16px;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:12px;
+  padding:12px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* IMAGE (SMALL) */
+.card img{
+  width:100%;
+  height:110px;
+  object-fit:contain;
+  padding:8px;
+  cursor:pointer;
+  transition:.2s;
+}
+
+.card img:active{
+  transform:scale(.95);
+}
+
+/* CONTENT */
+.content{
+  padding:10px;
+}
+
+.title{
+  font-size:13px;
+  font-weight:600;
+}
+
+.desc{
+  font-size:11px;
+  color:#666;
+  margin-bottom:5px;
+}
+
+/* BLOCK */
+.block-title{
+  font-size:9px;
+  color:#888;
+  margin-top:5px;
+}
+
+/* OPTIONS */
+.options{
+  display:flex;
+  flex-wrap:wrap;
+  gap:3px;
+  margin-top:3px;
+}
+
+.opt{
+  font-size:9px;
+  padding:3px 5px;
+  border:1px solid #ddd;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.opt.active{
+  background:black;
+  color:white;
+}
+
+/* SUCCESS */
+.success{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:999;
+}
+
+.big{
+  font-size:140px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">Job Opportunities</div>
+
+<div class="grid">
+
+<!-- SECURITY -->
+<div class="card">
+  <img src="https://i.pinimg.com/736x/9c/be/aa/9cbeaa09d2153cc96183f96ad683632b.jpg" onclick="applyJob(this)">
+  <div class="content">
+    <div class="title">Working in Security</div>
+    <div class="desc">Stable job and flexible shifts</div>
+
+    <div class="block-title">Work type</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Home</div>
+      <div class="opt" onclick="selectOpt(this)">Office</div>
+    </div>
+
+    <div class="block-title">Schedule</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Full</div>
+      <div class="opt" onclick="selectOpt(this)">Part</div>
+      <div class="opt" onclick="selectOpt(this)">Remote</div>
+    </div>
+
+    <div class="block-title">Additional</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">No Exp</div>
+      <div class="opt" onclick="selectOpt(this)">Quick</div>
+      <div class="opt" onclick="selectOpt(this)">Flex</div>
+    </div>
+  </div>
+</div>
+
+<!-- DELIVERY -->
+<div class="card">
+  <img src="https://i.pinimg.com/1200x/13/51/54/13515440c1429b8a360d5b6e06407fe9.jpg" onclick="applyJob(this)">
+  <div class="content">
+    <div class="title">Delivery Driver</div>
+    <div class="desc">Fast start and good income</div>
+
+    <div class="block-title">Work type</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Home</div>
+      <div class="opt" onclick="selectOpt(this)">Office</div>
+    </div>
+
+    <div class="block-title">Schedule</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Full</div>
+      <div class="opt" onclick="selectOpt(this)">Part</div>
+      <div class="opt" onclick="selectOpt(this)">Remote</div>
+    </div>
+
+    <div class="block-title">Additional</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">No Exp</div>
+      <div class="opt" onclick="selectOpt(this)">Quick</div>
+      <div class="opt" onclick="selectOpt(this)">Flex</div>
+    </div>
+  </div>
+</div>
+
+<!-- BARISTA -->
+<div class="card">
+  <img src="https://i.pinimg.com/736x/2f/e3/d0/2fe3d07ae37d32cfaa05f4a5bbfa7564.jpg" onclick="applyJob(this)">
+  <div class="content">
+    <div class="title">Barista</div>
+    <div class="desc">Friendly and cozy work</div>
+
+    <div class="block-title">Work type</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Home</div>
+      <div class="opt" onclick="selectOpt(this)">Office</div>
+    </div>
+
+    <div class="block-title">Schedule</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Full</div>
+      <div class="opt" onclick="selectOpt(this)">Part</div>
+      <div class="opt" onclick="selectOpt(this)">Remote</div>
+    </div>
+
+    <div class="block-title">Additional</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">No Exp</div>
+      <div class="opt" onclick="selectOpt(this)">Quick</div>
+      <div class="opt" onclick="selectOpt(this)">Flex</div>
+    </div>
+  </div>
+</div>
+
+<!-- FREELANCE -->
+<div class="card">
+  <img src="https://i.pinimg.com/1200x/f2/14/31/f21431752fbe6e5fb6468342209ef383.jpg" onclick="applyJob(this)">
+  <div class="content">
+    <div class="title">Freelance Work</div>
+    <div class="desc">Work from anywhere</div>
+
+    <div class="block-title">Work type</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Home</div>
+      <div class="opt" onclick="selectOpt(this)">Office</div>
+    </div>
+
+    <div class="block-title">Schedule</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">Full</div>
+      <div class="opt" onclick="selectOpt(this)">Part</div>
+      <div class="opt" onclick="selectOpt(this)">Remote</div>
+    </div>
+
+    <div class="block-title">Additional</div>
+    <div class="options">
+      <div class="opt" onclick="selectOpt(this)">No Exp</div>
+      <div class="opt" onclick="selectOpt(this)">Quick</div>
+      <div class="opt" onclick="selectOpt(this)">Flex</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+function selectOpt(el){
+  const parent=el.parentElement;
+  parent.querySelectorAll(".opt").forEach(x=>x.classList.remove("active"));
+  el.classList.add("active");
+}
+
+function applyJob(img){
+  img.style.transform="scale(.9)";
+  setTimeout(()=>img.style.transform="scale(1)",150);
+
+  const s=document.createElement("div");
+  s.className="success";
+  s.innerHTML=`<div class="big">✔</div>`;
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
